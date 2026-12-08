@@ -1,0 +1,92 @@
+pizza_name_id,pizza_ingredients,pizza_category
+hawaiian_m,"Sliced Ham, Pineapple, Mozzarella Cheese",Classic
+classic_dlx_m,"Pepperoni, Mushrooms, Red Onions, Red Peppers, Bacon",Classic
+five_cheese_l,"Mozzarella Cheese, Provolone Cheese, Smoked Gouda Cheese, Romano Cheese, Blue Cheese, Garlic",Veggie
+ital_supr_l,"Calabrese Salami, Capocollo, Tomatoes, Red Onions, Green Olives, Garlic",Supreme
+mexicana_m,"Tomatoes, Red Peppers, Jalapeno Peppers, Red Onions, Cilantro, Corn, Chipotle Sauce, Garlic",Veggie
+thai_ckn_l,"Chicken, Pineapple, Tomatoes, Red Peppers, Thai Sweet Chilli Sauce",Chicken
+ital_supr_m,"Calabrese Salami, Capocollo, Tomatoes, Red Onions, Green Olives, Garlic",Supreme
+prsc_argla_l,"Prosciutto di San Daniele, Arugula, Mozzarella Cheese",Supreme
+bbq_ckn_s,"Barbecued Chicken, Red Peppers, Green Peppers, Tomatoes, Red Onions, Barbecue Sauce",Chicken
+the_greek_s,"Kalamata Olives, Feta Cheese, Tomatoes, Garlic, Beef Chuck Roast, Red Onions",Classic
+spinach_supr_s,"Spinach, Red Onions, Pepperoni, Tomatoes, Artichokes, Kalamata Olives, Garlic, Asiago Cheese",Supreme
+classic_dlx_s,"Pepperoni, Mushrooms, Red Onions, Red Peppers, Bacon",Classic
+green_garden_s,"Spinach, Mushrooms, Tomatoes, Green Olives, Feta Cheese",Veggie
+ital_cpcllo_l,"Capocollo, Red Peppers, Tomatoes, Goat Cheese, Garlic, Oregano",Classic
+ital_supr_s,"Calabrese Salami, Capocollo, Tomatoes, Red Onions, Green Olives, Garlic",Supreme
+mexicana_s,"Tomatoes, Red Peppers, Jalapeno Peppers, Red Onions, Cilantro, Corn, Chipotle Sauce, Garlic",Veggie
+spicy_ital_l,"Capocollo, Tomatoes, Goat Cheese, Artichokes, Peperoncini verdi, Garlic",Supreme
+spin_pesto_l,"Spinach, Artichokes, Tomatoes, Sun-dried Tomatoes, Garlic, Pesto Sauce",Veggie
+veggie_veg_s,"Mushrooms, Tomatoes, Red Peppers, Green Peppers, Red Onions, Zucchini, Spinach, Garlic",Veggie
+mexicana_l,"Tomatoes, Red Peppers, Jalapeno Peppers, Red Onions, Cilantro, Corn, Chipotle Sauce, Garlic",Veggie
+southw_ckn_l,"Chicken, Tomatoes, Red Peppers, Red Onions, Jalapeno Peppers, Corn, Cilantro, Chipotle Sauce",Chicken
+bbq_ckn_l,"Barbecued Chicken, Red Peppers, Green Peppers, Tomatoes, Red Onions, Barbecue Sauce",Chicken
+cali_ckn_l,"Chicken, Artichoke, Spinach, Garlic, Jalapeno Peppers, Fontina Cheese, Gouda Cheese",Chicken
+cali_ckn_m,"Chicken, Artichoke, Spinach, Garlic, Jalapeno Peppers, Fontina Cheese, Gouda Cheese",Chicken
+pepperoni_l,"Mozzarella Cheese, Pepperoni",Classic
+cali_ckn_s,"Chicken, Artichoke, Spinach, Garlic, Jalapeno Peppers, Fontina Cheese, Gouda Cheese",Chicken
+ckn_pesto_l,"Chicken, Tomatoes, Red Peppers, Spinach, Garlic, Pesto Sauce",Chicken
+big_meat_s,"Bacon, Pepperoni, Italian Sausage, Chorizo Sausage",Classic
+soppressata_l,"Soppressata Salami, Fontina Cheese, Mozzarella Cheese, Mushrooms, Garlic",Supreme
+four_cheese_l,"Ricotta Cheese, Gorgonzola Piccante Cheese, Mozzarella Cheese, Parmigiano Reggiano Cheese, Garlic",Veggie
+napolitana_s,"Tomatoes, Anchovies, Green Olives, Red Onions, Garlic",Classic
+calabrese_m,"?duja Salami, Pancetta, Tomatoes, Red Onions, Friggitello Peppers, Garlic",Supreme
+four_cheese_m,"Ricotta Cheese, Gorgonzola Piccante Cheese, Mozzarella Cheese, Parmigiano Reggiano Cheese, Garlic",Veggie
+ital_veggie_s,"Eggplant, Artichokes, Tomatoes, Zucchini, Red Peppers, Garlic, Pesto Sauce",Veggie
+mediterraneo_m,"Spinach, Artichokes, Kalamata Olives, Sun-dried Tomatoes, Feta Cheese, Plum Tomatoes, Red Onions",Veggie
+peppr_salami_s,"Genoa Salami, Capocollo, Pepperoni, Tomatoes, Asiago Cheese, Garlic",Supreme
+spinach_fet_l,"Spinach, Mushrooms, Red Onions, Feta Cheese, Garlic",Veggie
+napolitana_l,"Tomatoes, Anchovies, Green Olives, Red Onions, Garlic",Classic
+sicilian_l,"Coarse Sicilian Salami, Tomatoes, Green Olives, Luganega Sausage, Onions, Garlic",Supreme
+ital_cpcllo_m,"Capocollo, Red Peppers, Tomatoes, Goat Cheese, Garlic, Oregano",Classic
+southw_ckn_s,"Chicken, Tomatoes, Red Peppers, Red Onions, Jalapeno Peppers, Corn, Cilantro, Chipotle Sauce",Chicken
+bbq_ckn_m,"Barbecued Chicken, Red Peppers, Green Peppers, Tomatoes, Red Onions, Barbecue Sauce",Chicken
+pepperoni_m,"Mozzarella Cheese, Pepperoni",Classic
+prsc_argla_s,"Prosciutto di San Daniele, Arugula, Mozzarella Cheese",Supreme
+sicilian_m,"Coarse Sicilian Salami, Tomatoes, Green Olives, Luganega Sausage, Onions, Garlic",Supreme
+veggie_veg_l,"Mushrooms, Tomatoes, Red Peppers, Green Peppers, Red Onions, Zucchini, Spinach, Garlic",Veggie
+ckn_alfredo_s,"Chicken, Red Onions, Red Peppers, Mushrooms, Asiago Cheese, Alfredo Sauce",Chicken
+pepperoni_s,"Mozzarella Cheese, Pepperoni",Classic
+green_garden_l,"Spinach, Mushrooms, Tomatoes, Green Olives, Feta Cheese",Veggie
+green_garden_m,"Spinach, Mushrooms, Tomatoes, Green Olives, Feta Cheese",Veggie
+pep_msh_pep_l,"Pepperoni, Mushrooms, Green Peppers",Classic
+hawaiian_s,"Sliced Ham, Pineapple, Mozzarella Cheese",Classic
+peppr_salami_m,"Genoa Salami, Capocollo, Pepperoni, Tomatoes, Asiago Cheese, Garlic",Supreme
+ckn_alfredo_m,"Chicken, Red Onions, Red Peppers, Mushrooms, Asiago Cheese, Alfredo Sauce",Chicken
+peppr_salami_l,"Genoa Salami, Capocollo, Pepperoni, Tomatoes, Asiago Cheese, Garlic",Supreme
+spin_pesto_s,"Spinach, Artichokes, Tomatoes, Sun-dried Tomatoes, Garlic, Pesto Sauce",Veggie
+thai_ckn_m,"Chicken, Pineapple, Tomatoes, Red Peppers, Thai Sweet Chilli Sauce",Chicken
+classic_dlx_l,"Pepperoni, Mushrooms, Red Onions, Red Peppers, Bacon",Classic
+ckn_pesto_m,"Chicken, Tomatoes, Red Peppers, Spinach, Garlic, Pesto Sauce",Chicken
+the_greek_xl,"Kalamata Olives, Feta Cheese, Tomatoes, Garlic, Beef Chuck Roast, Red Onions",Classic
+hawaiian_l,"Sliced Ham, Pineapple, Mozzarella Cheese",Classic
+pep_msh_pep_s,"Pepperoni, Mushrooms, Green Peppers",Classic
+spinach_supr_m,"Spinach, Red Onions, Pepperoni, Tomatoes, Artichokes, Kalamata Olives, Garlic, Asiago Cheese",Supreme
+prsc_argla_m,"Prosciutto di San Daniele, Arugula, Mozzarella Cheese",Supreme
+mediterraneo_l,"Spinach, Artichokes, Kalamata Olives, Sun-dried Tomatoes, Feta Cheese, Plum Tomatoes, Red Onions",Veggie
+southw_ckn_m,"Chicken, Tomatoes, Red Peppers, Red Onions, Jalapeno Peppers, Corn, Cilantro, Chipotle Sauce",Chicken
+pep_msh_pep_m,"Pepperoni, Mushrooms, Green Peppers",Classic
+sicilian_s,"Coarse Sicilian Salami, Tomatoes, Green Olives, Luganega Sausage, Onions, Garlic",Supreme
+spicy_ital_s,"Capocollo, Tomatoes, Goat Cheese, Artichokes, Peperoncini verdi, Garlic",Supreme
+thai_ckn_s,"Chicken, Pineapple, Tomatoes, Red Peppers, Thai Sweet Chilli Sauce",Chicken
+spinach_supr_l,"Spinach, Red Onions, Pepperoni, Tomatoes, Artichokes, Kalamata Olives, Garlic, Asiago Cheese",Supreme
+ital_veggie_l,"Eggplant, Artichokes, Tomatoes, Zucchini, Red Peppers, Garlic, Pesto Sauce",Veggie
+veggie_veg_m,"Mushrooms, Tomatoes, Red Peppers, Green Peppers, Red Onions, Zucchini, Spinach, Garlic",Veggie
+the_greek_m,"Kalamata Olives, Feta Cheese, Tomatoes, Garlic, Beef Chuck Roast, Red Onions",Classic
+ckn_pesto_s,"Chicken, Tomatoes, Red Peppers, Spinach, Garlic, Pesto Sauce",Chicken
+spinach_fet_s,"Spinach, Mushrooms, Red Onions, Feta Cheese, Garlic",Veggie
+spicy_ital_m,"Capocollo, Tomatoes, Goat Cheese, Artichokes, Peperoncini verdi, Garlic",Supreme
+ital_veggie_m,"Eggplant, Artichokes, Tomatoes, Zucchini, Red Peppers, Garlic, Pesto Sauce",Veggie
+ital_cpcllo_s,"Capocollo, Red Peppers, Tomatoes, Goat Cheese, Garlic, Oregano",Classic
+mediterraneo_s,"Spinach, Artichokes, Kalamata Olives, Sun-dried Tomatoes, Feta Cheese, Plum Tomatoes, Red Onions",Veggie
+spinach_fet_m,"Spinach, Mushrooms, Red Onions, Feta Cheese, Garlic",Veggie
+napolitana_m,"Tomatoes, Anchovies, Green Olives, Red Onions, Garlic",Classic
+spin_pesto_m,"Spinach, Artichokes, Tomatoes, Sun-dried Tomatoes, Garlic, Pesto Sauce",Veggie
+brie_carre_s,"Brie Carre Cheese, Prosciutto, Caramelized Onions, Pears, Thyme, Garlic",Supreme
+ckn_alfredo_l,"Chicken, Red Onions, Red Peppers, Mushrooms, Asiago Cheese, Alfredo Sauce",Chicken
+calabrese_s,"?duja Salami, Pancetta, Tomatoes, Red Onions, Friggitello Peppers, Garlic",Supreme
+the_greek_l,"Kalamata Olives, Feta Cheese, Tomatoes, Garlic, Beef Chuck Roast, Red Onions",Classic
+soppressata_m,"Soppressata Salami, Fontina Cheese, Mozzarella Cheese, Mushrooms, Garlic",Supreme
+soppressata_s,"Soppressata Salami, Fontina Cheese, Mozzarella Cheese, Mushrooms, Garlic",Supreme
+calabrese_l,"?duja Salami, Pancetta, Tomatoes, Red Onions, Friggitello Peppers, Garlic",Supreme
+the_greek_xxl,"Kalamata Olives, Feta Cheese, Tomatoes, Garlic, Beef Chuck Roast, Red Onions",Classic
